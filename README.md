@@ -197,6 +197,12 @@ Your own VMs (Advanced Lab Manager, first part): create VMs from the same verifi
 
 ![Create VM dialog](screenshots/26-virtual-lab-create-vm.jpg)
 
+Import and export (second part): bring in a qcow2 or raw disk, but only together with the checksum its publisher gives. The file is copied and checked before anything uses it; a mismatch, a disk that points to other files on your computer, an encrypted disk or another format is refused, and the file you picked is never changed. Export writes a small description of the VM and, if you want, a standalone copy of its disk with its own checksum, ready to import again. Tested end to end: data written inside a VM came back after export and re-import. Below: the published Debian cloud image imported against its SHA-512 and running.
+
+![An imported VM in the AEGIS Virtual Lab](screenshots/27-virtual-lab-import.jpg)
+
+![Import VM dialog](screenshots/28-virtual-lab-import-dialog.jpg)
+
 ### From power-on to desktop
 
 | Boot screen | Login |
@@ -239,7 +245,7 @@ flowchart LR
 **Next**
 
 - **Milestone done:** the three modes, Game Hub and the new desktop passed their full virtual-machine test and a real-laptop USB test (November 2026). A small Disk-ring fix goes into the next build. Next up: Cyber Virtual Labs.
-- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the first part of the advanced lab manager (your own VMs, snapshots, clones). Next: importing and exporting VMs.
+- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the advanced lab manager (your own VMs, snapshots, clones, checksum-checked import and export). Next: checking the isolation and permission rules as a whole.
 - **Updates done properly:** module-aware updates with history, health checks, and rollback if something goes wrong.
 
 **On the way to 1.0**
