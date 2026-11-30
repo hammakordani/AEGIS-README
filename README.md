@@ -47,6 +47,7 @@ Most people have to pick between a simple desktop that hides what it does and a 
 
 | | |
 |---|---|
+| 💿 **AEGIS Installer** *(in development)* | Work has started on AEGIS's own installer, with a **Beginner** path (whole disk, **encryption on by default**) and an **Advanced** path. Safety comes first: the installer only ever offers disks it can identify for certain, and refuses the USB stick AEGIS is running from, disks in use, disks that look identical to another one and disks that are too small. It warns when Windows or another Linux is found. First part done: the disk check, which writes nothing (tested in a virtual machine with nine kinds of test disks). |
 | 🧪 **AEGIS Virtual Lab** *(now on the test image)* | Practice machines for **Cyber** mode, so you can learn on computers you own without touching your own system. The virtualization software is installed only when you ask (password once), runs entirely as you (no background service with administrator rights), and lab disks are only stored on a real disk. First templates: a **Linux basics box** and a **Network practice pair** (two machines that see only each other). Their Debian images are downloaded only after you agree and are checked against a reviewed checksum; a mismatch is deleted. Labs start, stop, reset and get removed with one click or one command, and open in a console already logged in as `learner`. Internet for a lab is off by default and asked every time; when on, the lab cannot reach programs that listen only on your own computer. The practice tools (Nmap, tcpdump, iperf3) are downloaded once, after you agree, as Debian packages checked against Debian's signatures, and the lab machines install them from a read-only disc without ever going online. Now part of the installable test image: in its virtual-machine test the Linux basics box was set up, downloaded, verified and started from the Security Lab, fully offline. |
 | 🔕 **One update notifier** | Only the AEGIS update notifier runs at login now; KDE's own update popup, which still slipped through, stays off. |
 | 💽 **Disk ring fixed** | The System Monitor card now shows how full your system really is, also when AEGIS runs from a USB stick (it used to show 100 %). |
@@ -222,6 +223,12 @@ Tested in the real Cyber desktop (live session in a virtual machine, at 1920x108
 On the installable test image (November 2026): Cyber mode with the Security Lab, where Beginner Lab and Advanced Lab Manager now come built in. The System Monitor card shows real disk use when started from a USB stick, and the status card reports the security updates Debian has waiting.
 
 ![Cyber mode on the new test image with Beginner Lab and Advanced Lab Manager](screenshots/33-test-image-cyber-security-lab.jpg)
+
+### AEGIS Installer (in development)
+
+The first piece of the installer is its disk check. It reads the disks without changing anything and explains, in plain words, which ones AEGIS may install on and why the others are not offered. Below, AEGIS is running from a USB stick in a virtual machine: the stick itself is refused ("AEGIS is running from this disk right now"), while two empty test disks are offered. Installing next to Windows is not part of the first version.
+
+![Installer disk check refusing the USB stick AEGIS runs from](screenshots/34-installer-disk-check.jpg)
 
 ### From power-on to desktop
 
