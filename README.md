@@ -211,6 +211,12 @@ The same check now runs automatically every time a lab machine starts: a machine
 
 ![A changed lab machine refused, repaired and started with its data intact](screenshots/30-virtual-lab-repair.jpg)
 
+Tested in the real Cyber desktop (live session in a virtual machine, at 1920x1080 and 1366x768): the Security Lab lists Beginner Lab and Advanced Lab Manager, and both open with the keyboard alone. Setup, download, start and console all go through the windows, with a question before anything is installed or downloaded. Switching to Daily mode leaves a running lab alone, and a lab stored on a real disk keeps its data across a restart. The test found and fixed seven issues, among them focus starting on a removal button, a status that did not update while a machine was starting, and windows larger than a small screen.
+
+![Beginner Lab in the Security Lab](screenshots/31-virtual-lab-in-security-lab.jpg)
+
+![Virtual Lab on a 1366x768 screen with a running lab](screenshots/32-virtual-lab-1366.jpg)
+
 ### From power-on to desktop
 
 | Boot screen | Login |
@@ -253,7 +259,7 @@ flowchart LR
 **Next**
 
 - **Milestone done:** the three modes, Game Hub and the new desktop passed their full virtual-machine test and a real-laptop USB test (November 2026). A small Disk-ring fix goes into the next build. Next up: Cyber Virtual Labs.
-- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the advanced lab manager (your own VMs, snapshots, clones, checksum-checked import and export), an isolation check of every lab machine (also run before each start), and Security Lab entries. Next: testing in the real desktop session (keyboard, contrast, screen sizes), then the test image.
+- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the advanced lab manager (your own VMs, snapshots, clones, checksum-checked import and export), an isolation check of every lab machine (also run before each start), and Security Lab entries. tested in the real desktop session (keyboard, contrast, screen sizes, restart). Next: the new test image.
 - **Updates done properly:** module-aware updates with history, health checks, and rollback if something goes wrong.
 
 **On the way to 1.0**
