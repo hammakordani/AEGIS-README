@@ -47,7 +47,7 @@ Most people have to pick between a simple desktop that hides what it does and a 
 
 | | |
 |---|---|
-| 🧪 **AEGIS Virtual Lab** *(in development, not yet on the test image)* | Practice machines for **Cyber** mode, so you can learn on computers you own without touching your own system. The virtualization software is installed only when you ask (password once), runs entirely as you (no background service with administrator rights), and lab disks are only stored on a real disk. First templates: a **Linux basics box** and a **Network practice pair** (two machines that see only each other). Their Debian images are downloaded only after you agree and are checked against a reviewed checksum; a mismatch is deleted. Labs start, stop, reset and get removed with one click or one command, and open in a console already logged in as `learner`. Internet for a lab is off by default and asked every time; when on, the lab cannot reach programs that listen only on your own computer. Tested so far on the development computer and in throw-away virtual machines. |
+| 🧪 **AEGIS Virtual Lab** *(in development, not yet on the test image)* | Practice machines for **Cyber** mode, so you can learn on computers you own without touching your own system. The virtualization software is installed only when you ask (password once), runs entirely as you (no background service with administrator rights), and lab disks are only stored on a real disk. First templates: a **Linux basics box** and a **Network practice pair** (two machines that see only each other). Their Debian images are downloaded only after you agree and are checked against a reviewed checksum; a mismatch is deleted. Labs start, stop, reset and get removed with one click or one command, and open in a console already logged in as `learner`. Internet for a lab is off by default and asked every time; when on, the lab cannot reach programs that listen only on your own computer. The practice tools (Nmap, tcpdump, iperf3) are downloaded once, after you agree, as Debian packages checked against Debian's signatures, and the lab machines install them from a read-only disc without ever going online. Tested so far on the development computer and in throw-away virtual machines. |
 | 🖥️ **New AEGIS desktop** | A top bar with Applications, Places, Connectivity, Tools and Help menus; a left sidebar with every AEGIS area sorted into categories; and a column of glass cards on the right. Designed for laptop and desktop screens: checked at 1920×1080, 1600×900 and 1366×768. |
 | 📊 **Live cards on the desktop** | **System Monitor** (CPU, memory, disk), **Network** (download and upload) and **AEGIS OS** status (*System is up to date* or what needs attention). One shared, low-frequency update keeps them light, and they pause while hidden. |
 | 🌍 **Connectivity card** | Daily and Gaming show a short summary: how many connections, which countries, typical latency. **Cyber** shows a live world map with the countries you are connected to, latency per country and the fastest connections. Latency is the kernel's own measurement of your existing connections: AEGIS sends no probe packets, and your public IP appears only if you agree. |
@@ -183,6 +183,14 @@ Labs running (throw-away test machine, real state): the Linux basics box and bot
 
 ![AEGIS Virtual Lab with labs running](screenshots/22-virtual-lab-labs.jpg)
 
+Practice tools, offline: the Network practice pair now comes with Nmap, tcpdump and iperf3. Your computer downloads them once from Debian after you agree (47 packages, about 19 MB, every one checked against Debian's signatures, nothing run on your computer), and both lab machines install them from a read-only disc at their first start. The window shows the bundle and "tools: ok" for each machine.
+
+![AEGIS Virtual Lab with the practice tools ready](screenshots/23-virtual-lab-tools.jpg)
+
+Inside the pair (real console session): Nmap scans the other machine, iperf3 measures the private link, and the internet stays out of reach.
+
+![Console of a lab machine using Nmap and iperf3 offline](screenshots/24-virtual-lab-tools-console.jpg)
+
 ### From power-on to desktop
 
 | Boot screen | Login |
@@ -225,7 +233,7 @@ flowchart LR
 **Next**
 
 - **Milestone done:** the three modes, Game Hub and the new desktop passed their full virtual-machine test and a real-laptop USB test (November 2026). A small Disk-ring fix goes into the next build. Next up: Cyber Virtual Labs.
-- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, and starting, stopping, resetting and removing labs with one command or one click. Next: the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline.
+- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, and the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline. Next: the advanced lab manager.
 - **Updates done properly:** module-aware updates with history, health checks, and rollback if something goes wrong.
 
 **On the way to 1.0**
