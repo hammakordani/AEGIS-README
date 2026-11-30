@@ -203,6 +203,10 @@ Import and export (second part): bring in a qcow2 or raw disk, but only together
 
 ![Import VM dialog](screenshots/28-virtual-lab-import-dialog.jpg)
 
+Isolation check: lab machines get no shared folder, no shared clipboard, no USB, no screen or sound connection to your computer and no open port, and their disks stay in the lab folder. `aegis-vlab check` reads what is actually running and compares it with that list, so a machine changed behind the app's back is reported. In the test below, a lab was deliberately given a shared folder and a remote screen: the check caught both, and passed again once the original was restored. Folders that hold your keys, passwords and settings (for example `~/.ssh`) and system folders are refused for lab storage, import and export. A network capture during the test showed that the app and offline labs send nothing out of the computer. A virtual machine is strong isolation, but not absolute, so keep the system updated.
+
+![Isolation check catching a changed lab machine](screenshots/29-virtual-lab-isolation-check.jpg)
+
 ### From power-on to desktop
 
 | Boot screen | Login |
@@ -245,7 +249,7 @@ flowchart LR
 **Next**
 
 - **Milestone done:** the three modes, Game Hub and the new desktop passed their full virtual-machine test and a real-laptop USB test (November 2026). A small Disk-ring fix goes into the next build. Next up: Cyber Virtual Labs.
-- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the advanced lab manager (your own VMs, snapshots, clones, checksum-checked import and export). Next: checking the isolation and permission rules as a whole.
+- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the advanced lab manager (your own VMs, snapshots, clones, checksum-checked import and export), and an isolation check of every lab machine. Next: final integration and accessibility testing, then the test image.
 - **Updates done properly:** module-aware updates with history, health checks, and rollback if something goes wrong.
 
 **On the way to 1.0**
