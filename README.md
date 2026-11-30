@@ -191,6 +191,12 @@ Inside the pair (real console session): Nmap scans the other machine, iperf3 mea
 
 ![Console of a lab machine using Nmap and iperf3 offline](screenshots/24-virtual-lab-tools-console.jpg)
 
+Your own VMs (Advanced Lab Manager, first part): create VMs from the same verified Debian image with the CPUs, memory, disk and network you choose (offline, a private pair, or outbound internet after you agree), within limits that keep your computer responsive. Pause and resume, take snapshots of a shut-down VM and go back to them, clone a VM (the copy gets its own name and identity) and delete it. Anything that throws data away asks you to type the name first. Below: a real pair with practice tools and a paused VM with a snapshot.
+
+![Your own VMs in the AEGIS Virtual Lab](screenshots/25-virtual-lab-vms.jpg)
+
+![Create VM dialog](screenshots/26-virtual-lab-create-vm.jpg)
+
 ### From power-on to desktop
 
 | Boot screen | Login |
@@ -233,7 +239,7 @@ flowchart LR
 **Next**
 
 - **Milestone done:** the three modes, Game Hub and the new desktop passed their full virtual-machine test and a real-laptop USB test (November 2026). A small Disk-ring fix goes into the next build. Next up: Cyber Virtual Labs.
-- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, and the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline. Next: the advanced lab manager.
+- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the first part of the advanced lab manager (your own VMs, snapshots, clones). Next: importing and exporting VMs.
 - **Updates done properly:** module-aware updates with history, health checks, and rollback if something goes wrong.
 
 **On the way to 1.0**
