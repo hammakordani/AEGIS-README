@@ -47,7 +47,9 @@ Most people have to pick between a simple desktop that hides what it does and a 
 
 | | |
 |---|---|
-| 🧪 **AEGIS Virtual Lab** *(in development, not yet on the test image)* | Practice machines for **Cyber** mode, so you can learn on computers you own without touching your own system. The virtualization software is installed only when you ask (password once), runs entirely as you (no background service with administrator rights), and lab disks are only stored on a real disk. First templates: a **Linux basics box** and a **Network practice pair** (two machines that see only each other). Their Debian images are downloaded only after you agree and are checked against a reviewed checksum; a mismatch is deleted. Labs start, stop, reset and get removed with one click or one command, and open in a console already logged in as `learner`. Internet for a lab is off by default and asked every time; when on, the lab cannot reach programs that listen only on your own computer. The practice tools (Nmap, tcpdump, iperf3) are downloaded once, after you agree, as Debian packages checked against Debian's signatures, and the lab machines install them from a read-only disc without ever going online. Tested so far on the development computer and in throw-away virtual machines. |
+| 🧪 **AEGIS Virtual Lab** *(now on the test image)* | Practice machines for **Cyber** mode, so you can learn on computers you own without touching your own system. The virtualization software is installed only when you ask (password once), runs entirely as you (no background service with administrator rights), and lab disks are only stored on a real disk. First templates: a **Linux basics box** and a **Network practice pair** (two machines that see only each other). Their Debian images are downloaded only after you agree and are checked against a reviewed checksum; a mismatch is deleted. Labs start, stop, reset and get removed with one click or one command, and open in a console already logged in as `learner`. Internet for a lab is off by default and asked every time; when on, the lab cannot reach programs that listen only on your own computer. The practice tools (Nmap, tcpdump, iperf3) are downloaded once, after you agree, as Debian packages checked against Debian's signatures, and the lab machines install them from a read-only disc without ever going online. Now part of the installable test image: in its virtual-machine test the Linux basics box was set up, downloaded, verified and started from the Security Lab, fully offline. |
+| 🔕 **One update notifier** | Only the AEGIS update notifier runs at login now; KDE's own update popup, which still slipped through, stays off. |
+| 💽 **Disk ring fixed** | The System Monitor card now shows how full your system really is, also when AEGIS runs from a USB stick (it used to show 100 %). |
 | 🖥️ **New AEGIS desktop** | A top bar with Applications, Places, Connectivity, Tools and Help menus; a left sidebar with every AEGIS area sorted into categories; and a column of glass cards on the right. Designed for laptop and desktop screens: checked at 1920×1080, 1600×900 and 1366×768. |
 | 📊 **Live cards on the desktop** | **System Monitor** (CPU, memory, disk), **Network** (download and upload) and **AEGIS OS** status (*System is up to date* or what needs attention). One shared, low-frequency update keeps them light, and they pause while hidden. |
 | 🌍 **Connectivity card** | Daily and Gaming show a short summary: how many connections, which countries, typical latency. **Cyber** shows a live world map with the countries you are connected to, latency per country and the fastest connections. Latency is the kernel's own measurement of your existing connections: AEGIS sends no probe packets, and your public IP appears only if you agree. |
@@ -173,7 +175,7 @@ Connections shown by country on a map or a globe, worked out offline on your com
 
 ![Security Lab](screenshots/05-security-lab.jpg)
 
-### AEGIS Virtual Lab (in development)
+### AEGIS Virtual Lab
 
 Practice machines for Cyber mode. First preview, on the development computer with real readings: KVM available, the virtualization software not installed yet (it is installed only when you ask), lab storage on a real disk, and the Debian image for both templates downloaded and verified against its reviewed checksum.
 
@@ -217,6 +219,10 @@ Tested in the real Cyber desktop (live session in a virtual machine, at 1920x108
 
 ![Virtual Lab on a 1366x768 screen with a running lab](screenshots/32-virtual-lab-1366.jpg)
 
+On the installable test image (November 2026): Cyber mode with the Security Lab, where Beginner Lab and Advanced Lab Manager now come built in. The System Monitor card shows real disk use when started from a USB stick, and the status card reports the security updates Debian has waiting.
+
+![Cyber mode on the new test image with Beginner Lab and Advanced Lab Manager](screenshots/33-test-image-cyber-security-lab.jpg)
+
 ### From power-on to desktop
 
 | Boot screen | Login |
@@ -233,15 +239,15 @@ Tested in the real Cyber desktop (live session in a virtual machine, at 1920x108
 
 | Check | Result |
 |---|---|
-| 📦 Package tests in fresh Debian 13 systems: install, update, refusing incompatible versions, removal | **173 passed, 0 failed** |
+| 📦 Package tests in fresh Debian 13 systems: install, update, refusing incompatible versions, removal | **216 passed, 0 failed** |
 | 🌗 Mode engine tests (Daily, Gaming, Cyber, transitions, safe switching, rollback) | **213 passed** |
 | 🖥️ Desktop card tests (data, layout, contrast) | **18 passed** |
 | 🧭 Desktop layout in a virtual machine | Checked at **1920×1080 and 1366×768** (Daily and Cyber) and **1600×900** (Daily, Gaming and Cyber): nothing cut off, nothing overlapping |
 | ♿ Contrast of small text on the desktop cards | **At least 4.5:1**, measured on the brightest part of the Cyber wallpaper |
 | ⌨️ Keyboard | Tab reaches every card with a visible focus border; Enter opens the matching Security Center page |
 | 🔕 Network honesty | The Connectivity card sends no probe packets; your public IP is looked up only after you agree |
-| 🧪 Full test of the installable image in a virtual machine | **3 boots** (1920×1080 online, 1366×768 offline, reduced motion): **every automatic check passed, 0 failed**. The desktop cards, which Plasma can squeeze on the very first login, are put back in place automatically and stay there |
-| 💻 Real hardware | The new build booted from a USB stick on a real laptop (November 2026): boot screens, desktop cards, all three modes, Game Hub, Security Center, Network Observatory, firewall, Firefox and terminal **passed**. Steam setup, the update card and 125 % scaling were not tried yet. One display bug found: the Disk ring reads 100 % when started from USB; the fix comes in the next build |
+| 🧪 Full test of the installable image in a virtual machine | Newest image (November 2026), **3 boots** (1920×1080 online, 1366×768 offline, reduced motion): **every automatic check passed, 0 failed**, including the Virtual Lab from setup to a running offline lab, the fixed Disk ring and the single update notifier |
+| 💻 Real hardware | The new build booted from a USB stick on a real laptop (November 2026): boot screens, desktop cards, all three modes, Game Hub, Security Center, Network Observatory, firewall, Firefox and terminal **passed**. Steam setup, the update card and 125 % scaling were not tried yet. One display bug found: the Disk ring read 100 % when started from USB; fixed in the newest image, which is written to the USB stick and waiting for its laptop test |
 
 <sub>Not tested yet for the new desktop: screen readers, 4K/HiDPI and 125 % scaling.</sub>
 
