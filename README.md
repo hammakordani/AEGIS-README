@@ -207,6 +207,10 @@ Isolation check: lab machines get no shared folder, no shared clipboard, no USB,
 
 ![Isolation check catching a changed lab machine](screenshots/29-virtual-lab-isolation-check.jpg)
 
+The same check now runs automatically every time a lab machine starts: a machine whose settings were changed outside AEGIS is not started, and one command puts back AEGIS's own settings while keeping everything inside the machine (below: a file written in the lab is still there after the repair). The Security Lab in Cyber mode gets two entries, Beginner Lab and Advanced Lab Manager, which appear only when the Virtual Lab is installed.
+
+![A changed lab machine refused, repaired and started with its data intact](screenshots/30-virtual-lab-repair.jpg)
+
 ### From power-on to desktop
 
 | Boot screen | Login |
@@ -249,7 +253,7 @@ flowchart LR
 **Next**
 
 - **Milestone done:** the three modes, Game Hub and the new desktop passed their full virtual-machine test and a real-laptop USB test (November 2026). A small Disk-ring fix goes into the next build. Next up: Cyber Virtual Labs.
-- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the advanced lab manager (your own VMs, snapshots, clones, checksum-checked import and export), and an isolation check of every lab machine. Next: final integration and accessibility testing, then the test image.
+- **Cyber Virtual Labs (in progress):** optional practice machines, offline and isolated by default, with beginner templates and advanced management. Done so far: the virtualization choice (tested), the Virtual Lab app with its safe setup, the reviewed template catalogue with verified image downloads, starting, stopping, resetting and removing labs with one command or one click, the practice tools (Nmap, tcpdump, iperf3) delivered to the labs offline, and the advanced lab manager (your own VMs, snapshots, clones, checksum-checked import and export), an isolation check of every lab machine (also run before each start), and Security Lab entries. Next: testing in the real desktop session (keyboard, contrast, screen sizes), then the test image.
 - **Updates done properly:** module-aware updates with history, health checks, and rollback if something goes wrong.
 
 **On the way to 1.0**
