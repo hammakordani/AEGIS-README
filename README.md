@@ -47,7 +47,7 @@ Most people have to pick between a simple desktop that hides what it does and a 
 
 | | |
 |---|---|
-| 💿 **AEGIS Installer** *(in development)* | Work has started on AEGIS's own installer, with a **Beginner** path (whole disk, **encryption on by default**) and an **Advanced** path. Safety comes first: the installer only ever offers disks it can identify for certain, and refuses the USB stick AEGIS is running from, disks in use, disks that look identical to another one and disks that are too small. It warns when Windows or another Linux is found. Done so far: the disk check and the installation plan with its final summary, shown before anything is erased. Both only read and plan: in the virtual-machine test the test disks were byte-for-byte identical before and after. |
+| 💿 **AEGIS Installer** *(in development)* | Work has started on AEGIS's own installer, with a **Beginner** path (whole disk, **encryption on by default**) and an **Advanced** path. Safety comes first: the installer only ever offers disks it can identify for certain, and refuses the USB stick AEGIS is running from, disks in use, disks that look identical to another one and disks that are too small. It warns when Windows or another Linux is found. Done so far: the disk check, the installation plan with its final summary, and now the part that **really installs**. In virtual-machine tests AEGIS was installed on a whole disk **with and without encryption**, and **into the free space next to a Windows test disk** — the Windows partitions were byte-for-byte identical before and after. Each installed system then started on its own (passphrase, login, desktop). The installer's own screens come next; for now it is driven from the command line in tests. |
 | 🧪 **AEGIS Virtual Lab** *(now on the test image)* | Practice machines for **Cyber** mode, so you can learn on computers you own without touching your own system. The virtualization software is installed only when you ask (password once), runs entirely as you (no background service with administrator rights), and lab disks are only stored on a real disk. First templates: a **Linux basics box** and a **Network practice pair** (two machines that see only each other). Their Debian images are downloaded only after you agree and are checked against a reviewed checksum; a mismatch is deleted. Labs start, stop, reset and get removed with one click or one command, and open in a console already logged in as `learner`. Internet for a lab is off by default and asked every time; when on, the lab cannot reach programs that listen only on your own computer. The practice tools (Nmap, tcpdump, iperf3) are downloaded once, after you agree, as Debian packages checked against Debian's signatures, and the lab machines install them from a read-only disc without ever going online. Now part of the installable test image: in its virtual-machine test the Linux basics box was set up, downloaded, verified and started from the Security Lab, fully offline. |
 | 🔕 **One update notifier** | Only the AEGIS update notifier runs at login now; KDE's own update popup, which still slipped through, stays off. |
 | 💽 **Disk ring fixed** | The System Monitor card now shows how full your system really is, also when AEGIS runs from a USB stick (it used to show 100 %). |
@@ -226,13 +226,31 @@ On the installable test image (November 2026): Cyber mode with the Security Lab,
 
 ### AEGIS Installer (in development)
 
-The first piece of the installer is its disk check. It reads the disks without changing anything and explains, in plain words, which ones AEGIS may install on and why the others are not offered. Below, AEGIS is running from a USB stick in a virtual machine: the stick itself is refused ("AEGIS is running from this disk right now"), while two empty test disks are offered. Installing next to Windows is not part of the first version.
+The first piece of the installer is its disk check. It reads the disks without changing anything and explains, in plain words, which ones AEGIS may install on and why the others are not offered. Below, AEGIS is running from a USB stick in a virtual machine: the stick itself is refused ("AEGIS is running from this disk right now"), while two empty test disks are offered. Shrinking Windows to make room is not part of the first version; installing into free space that is already there is.
 
 ![Installer disk check refusing the USB stick AEGIS runs from](screenshots/34-installer-disk-check.jpg)
 
-The second piece plans the installation and shows the final summary in plain words before anything is touched: which disk, what will be erased or kept, the new partitions, whether encryption is on, and the language, keyboard and time zone (taken from the live session by default; every language Debian offers is available). Below, an Advanced plan installs into the free space next to a Windows test disk: the four Windows partitions are kept unchanged and AEGIS gets its own boot partition and an encrypted system partition. This is still a dry run: installing is not available yet.
+The second piece plans the installation and shows the final summary in plain words before anything is touched: which disk, what will be erased or kept, the new partitions, whether encryption is on, and the language, keyboard and time zone (taken from the live session by default; every language Debian offers is available). Below, an Advanced plan installs into the free space next to a Windows test disk: the four Windows partitions are kept unchanged and AEGIS gets its own boot partition and an encrypted system partition. This step is a dry run: nothing is written.
 
 ![Installer dry run: AEGIS next to Windows, Windows kept unchanged](screenshots/35-installer-dry-run.jpg)
+
+The third piece carries the plan out: it checks the disk once more right before writing (if anything changed since you confirmed, it stops without touching the disk), creates and formats the partitions, sets up encryption, copies the system, creates your account with your language, keyboard and time zone, and installs the boot loader. Your passphrase and password are never written to a file or a log. If anything fails, it cleans up and tells you what happened.
+
+In the virtual-machine tests, the encrypted system asks for its passphrase at every start; a wrong passphrase is refused:
+
+![Installed AEGIS asking for the disk passphrase, a wrong one refused](screenshots/36-installer-encrypted-unlock.jpg)
+
+Then the login screen shows the account created by the installer, and the AEGIS desktop opens:
+
+| First login | Installed desktop |
+|:---:|:---:|
+| ![Login screen of the installed system](screenshots/37-installer-first-login.jpg) | ![AEGIS desktop on the installed system](screenshots/38-installer-installed-desktop.jpg) |
+
+Installed into the free space next to a Windows test disk (Windows system partition, reserved partition, a data partition with files, recovery partition): AEGIS wrote only its own three new partitions, and the four Windows partitions were **byte-for-byte identical** before and after. The computer's firmware starts AEGIS from its own boot entry (top line), and the desktop opens:
+
+![AEGIS installed next to Windows, started from its own boot entry](screenshots/39-installer-next-to-windows.jpg)
+
+Still to do before the installer is ready: its screens, a Windows entry in the boot menu, AEGIS names in the boot menu, and tests on real laptops.
 
 ### From power-on to desktop
 
@@ -258,6 +276,7 @@ The second piece plans the installation and shows the final summary in plain wor
 | ⌨️ Keyboard | Tab reaches every card with a visible focus border; Enter opens the matching Security Center page |
 | 🔕 Network honesty | The Connectivity card sends no probe packets; your public IP is looked up only after you agree |
 | 🧪 Full test of the installable image in a virtual machine | Newest image (November 2026), **3 boots** (1920×1080 online, 1366×768 offline, reduced motion): **every automatic check passed, 0 failed**, including the Virtual Lab from setup to a running offline lab, the fixed Disk ring and the single update notifier |
+| 💿 Installer in a virtual machine | Encrypted install on a whole disk, unencrypted install, and install into the free space next to a Windows test disk: **all finished and started on their own** (passphrase, login, desktop). Windows partitions **byte-for-byte identical** before and after. A plan made before the disk changed was **refused without writing anything**. Installer unit tests: **51 passed** |
 | 💻 Real hardware | The new build booted from a USB stick on a real laptop (November 2026): boot screens, desktop cards, all three modes, Game Hub, Security Center, Network Observatory, firewall, Firefox and terminal **passed**. Steam setup, the update card and 125 % scaling were not tried yet. One display bug found: the Disk ring read 100 % when started from USB; fixed in the newest image, which is written to the USB stick and waiting for its laptop test |
 
 <sub>Not tested yet for the new desktop: screen readers, 4K/HiDPI and 125 % scaling.</sub>
