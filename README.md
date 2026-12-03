@@ -47,7 +47,7 @@ Most people have to pick between a simple desktop that hides what it does and a 
 
 | | |
 |---|---|
-| 💿 **AEGIS Installer** *(in development)* | Work has started on AEGIS's own installer, with a **Beginner** path (whole disk, **encryption on by default**) and an **Advanced** path. Safety comes first: the installer only ever offers disks it can identify for certain, and refuses the USB stick AEGIS is running from, disks in use, disks that look identical to another one and disks that are too small. It warns when Windows or another Linux is found. Done so far: the disk check, the installation plan with its final summary, and now the part that **really installs**. In virtual-machine tests AEGIS was installed on a whole disk **with and without encryption**, and **into the free space next to a Windows test disk** — the Windows partitions were byte-for-byte identical before and after. Each installed system then started on its own (passphrase, login, desktop). Now finished in the engine: a last disk check right before writing, a Stop that always cleans up, **AEGIS OS** in the boot menu, a **Windows entry** in the boot menu, a faster first start, and the disk passphrase typed on the **AEGIS start screen**. Now it also has its **own graphical installer window** for the Beginner path, tested in virtual machines by mouse and by keyboard only, and the **Advanced path**: choose the sizes, install into **one chosen free space next to Windows**, pick how strongly the disk passphrase is protected, keep Windows out of the boot menu if you want, and leave out optional extras. Interrupted installs are now recognised and can be reused, and a **boot repair** brings back an installed AEGIS OS that no longer starts. |
+| 💿 **AEGIS Installer** *(in development)* | Work has started on AEGIS's own installer, with a **Beginner** path (whole disk, **encryption on by default**) and an **Advanced** path. Safety comes first: the installer only ever offers disks it can identify for certain, and refuses the USB stick AEGIS is running from, disks in use, disks that look identical to another one and disks that are too small. It warns when Windows or another Linux is found. Done so far: the disk check, the installation plan with its final summary, and now the part that **really installs**. In virtual-machine tests AEGIS was installed on a whole disk **with and without encryption**, and **into the free space next to a Windows test disk** — the Windows partitions were byte-for-byte identical before and after. Each installed system then started on its own (passphrase, login, desktop). Now finished in the engine: a last disk check right before writing, a Stop that always cleans up, **AEGIS OS** in the boot menu, a **Windows entry** in the boot menu, a faster first start, and the disk passphrase typed on the **AEGIS start screen**. Now it also has its **own graphical installer window** for the Beginner path, tested in virtual machines by mouse and by keyboard only, and the **Advanced path**: choose the sizes, install into **one chosen free space next to Windows**, pick how strongly the disk passphrase is protected, keep Windows out of the boot menu if you want, and leave out optional extras. Interrupted installs are now recognised and can be reused, and a **boot repair** brings back an installed AEGIS OS that no longer starts. The new test image now includes the installer: **Install AEGIS OS** is on the live Desktop. |
 | 🧪 **AEGIS Virtual Lab** *(now on the test image)* | Practice machines for **Cyber** mode, so you can learn on computers you own without touching your own system. The virtualization software is installed only when you ask (password once), runs entirely as you (no background service with administrator rights), and lab disks are only stored on a real disk. First templates: a **Linux basics box** and a **Network practice pair** (two machines that see only each other). Their Debian images are downloaded only after you agree and are checked against a reviewed checksum; a mismatch is deleted. Labs start, stop, reset and get removed with one click or one command, and open in a console already logged in as `learner`. Internet for a lab is off by default and asked every time; when on, the lab cannot reach programs that listen only on your own computer. The practice tools (Nmap, tcpdump, iperf3) are downloaded once, after you agree, as Debian packages checked against Debian's signatures, and the lab machines install them from a read-only disc without ever going online. Now part of the installable test image: in its virtual-machine test the Linux basics box was set up, downloaded, verified and started from the Security Lab, fully offline. |
 | 🔕 **One update notifier** | Only the AEGIS update notifier runs at login now; KDE's own update popup, which still slipped through, stays off. |
 | 💽 **Disk ring fixed** | The System Monitor card now shows how full your system really is, also when AEGIS runs from a USB stick (it used to show 100 %). |
@@ -336,7 +336,22 @@ What the tests in virtual machines showed:
   - a damaged boot partition could slip past the read-only check;
   - some error messages named the wrong program.
 
-The installer is not on the USB image yet. It arrives with the next test image, followed by tests on real laptops.
+#### On the new test image
+
+The installer is now part of a new test image. In the live session, **Install AEGIS OS** appears on the Desktop and in the sidebar. Neither exists on an installed system: the installer removes itself from every system it installs.
+
+| Live desktop with Install AEGIS OS | The install finished |
+|:---:|:---:|
+| ![Live desktop: Install AEGIS OS on the Desktop and in the sidebar](screenshots/53-live-desktop-install-aegis-os.jpg) | ![Installer: AEGIS OS is installed](screenshots/54-installer-installed.jpg) |
+
+What the tests in virtual machines showed:
+
+- An install started from the new Desktop icon, with nothing added to the machine, finished in about 11 minutes. Everything the boot menu needs came from the image itself.
+- The installed system then started on its own, from its own boot entry. It asked for the disk passphrase on the AEGIS start screen, then reached the login and the desktop.
+- On that installed system the installer was gone: no icon, no sidebar entry, no program.
+- All earlier checks of the test image still pass.
+
+Next: tests from a real USB stick on real laptops.
 
 ### From power-on to desktop
 
