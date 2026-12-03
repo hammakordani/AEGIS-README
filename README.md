@@ -351,7 +351,7 @@ What the tests in virtual machines showed:
 - On that installed system the installer was gone: no icon, no sidebar entry, no program.
 - All earlier checks of the test image still pass.
 
-Next: tests from a real USB stick on real laptops.
+The image has been written to a USB stick and the copy verified. Next: tests on real laptops.
 
 ### From power-on to desktop
 
