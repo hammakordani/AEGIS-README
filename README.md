@@ -51,7 +51,7 @@ A 2:48 film about where AEGIS OS is today and where it is going. Every screen in
 
 ## ✨ What's new
 
-> New features below are built and tested in a virtual machine (see [How it is tested](#-how-it-is-tested)). They are now on the installable test image, which passed its full virtual-machine test; the real-laptop test is next.
+> New features below are built and tested in a virtual machine (see [How it is tested](#-how-it-is-tested)). They are now on the installable test image, which passed its full virtual-machine test and, in December 2026, a live test from a USB stick on a real laptop.
 
 | | |
 |---|---|
@@ -359,7 +359,7 @@ What the tests in virtual machines showed:
 - On that installed system the installer was gone: no icon, no sidebar entry, no program.
 - All earlier checks of the test image still pass.
 
-The image has been written to a USB stick and the copy verified. Next: tests on real laptops.
+The image has been written to a USB stick and the copy verified. **Real-laptop test (December 2026): passed.** Started live from the stick, the laptop booted to the AEGIS desktop, **Install AEGIS OS** was on the Desktop and in the sidebar, and the installer opened and listed the laptop's disks. Nothing was installed on the laptop: installing on real hardware is still to be tested.
 
 ### From power-on to desktop
 
@@ -386,7 +386,7 @@ The image has been written to a USB stick and the copy verified. Next: tests on 
 | 🔕 Network honesty | The Connectivity card sends no probe packets; your public IP is looked up only after you agree |
 | 🧪 Full test of the installable image in a virtual machine | Newest image (November 2026), **3 boots** (1920×1080 online, 1366×768 offline, reduced motion): **every automatic check passed, 0 failed**, including the Virtual Lab from setup to a running offline lab, the fixed Disk ring and the single update notifier |
 | 💿 Installer in a virtual machine | Encrypted install on a whole disk, unencrypted install, and install into the free space next to a Windows test disk: **all finished and started on their own** (passphrase, login, desktop). Windows partitions **byte-for-byte identical** before and after. A disk changed after confirmation — even a second before writing — was **refused without writing anything**; Stop always left the disk closed and unmounted; the Windows entry in the AEGIS boot menu started the Windows test boot file; the passphrase prompt appeared on the AEGIS start screen. **Installer window:** encrypted installs by mouse and by keyboard only, a disk changed on the summary screen refused, Stop, no screen lock during a 12-minute install, 150 % scaling. Installer unit tests: **95 passed**; package install/update/remove tests: **218 passed** |
-| 💻 Real hardware | The new build booted from a USB stick on a real laptop (November 2026): boot screens, desktop cards, all three modes, Game Hub, Security Center, Network Observatory, firewall, Firefox and terminal **passed**. Steam setup, the update card and 125 % scaling were not tried yet. One display bug found: the Disk ring read 100 % when started from USB; fixed in the newest image, which is written to the USB stick and waiting for its laptop test |
+| 💻 Real hardware | The new build booted from a USB stick on a real laptop (November 2026): boot screens, desktop cards, all three modes, Game Hub, Security Center, Network Observatory, firewall, Firefox and terminal **passed**. Steam setup, the update card and 125 % scaling were not tried yet. One display bug found: the Disk ring read 100 % when started from USB; fixed in a later image. December 2026: the installer test image booted live from the USB stick on the same laptop and **passed** (desktop, installer opens and shows the disks); no install was done on real hardware yet |
 
 <sub>Not tested yet for the new desktop: screen readers, 4K/HiDPI and 125 % scaling.</sub>
 
