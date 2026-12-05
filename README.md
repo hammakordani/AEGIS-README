@@ -41,6 +41,14 @@ Most people have to pick between a simple desktop that hides what it does and a 
 - **For your privacy:** a system that shows what it is doing with real data, makes no hidden network requests and asks before optional ones.
 - **For the long run:** a modular Debian base where every part updates on its own, so AEGIS can keep growing without breaking your computer.
 
+## 🎬 The founder film
+
+[![AEGIS OS: the founder film (2:48)](assets/film-thumbnail.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/founder-film/aegis-founder-film_16x9.mp4)
+
+▶️ **[Watch the film (16:9, 2:48)](https://github.com/hammakordani/AEGIS-README/releases/download/founder-film/aegis-founder-film_16x9.mp4)** · 📱 [Vertical version (9:16)](https://github.com/hammakordani/AEGIS-README/releases/download/founder-film/aegis-founder-film_9x16.mp4) · [All files and subtitles](https://github.com/hammakordani/AEGIS-README/releases/tag/founder-film)
+
+A 2:48 film about where AEGIS OS is today and where it is going. Every screen in it is a **real recording** of the AEGIS test image running in a virtual machine. Features that do not exist yet are labelled **Planned** or **Vision** on screen. The founder appears as an avatar animated from the founder's own photo, with a synthetic voice. English narration, French subtitles.
+
 ## ✨ What's new
 
 > New features below are built and tested in a virtual machine (see [How it is tested](#-how-it-is-tested)). They are now on the installable test image, which passed its full virtual-machine test; the real-laptop test is next.
