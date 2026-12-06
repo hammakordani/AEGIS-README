@@ -49,6 +49,18 @@ Most people have to pick between a simple desktop that hides what it does and a 
 
 A 2:48 film about where AEGIS OS is today and where it is going. Every screen in it is a **real recording** of the AEGIS test image running in a virtual machine. Features that do not exist yet are labelled **Planned** or **Vision** on screen. The founder appears as an avatar animated from the founder's own photo, with a synthetic voice. English narration, French subtitles.
 
+## 🔭 The AEGIS ONE vision film
+
+[![AEGIS ONE: the vision (1:00)](assets/aegis-one-thumbnail.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_1080p.mp4)
+
+▶️ **[Watch the film (1:00, 1080p)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_1080p.mp4)** · 🖥️ [4K](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_4k.mp4) · 📱 [Vertical (9:16)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_9x16.mp4) · [All files, subtitles and the production package](https://github.com/hammakordani/AEGIS-README/releases/tag/aegis-one-vision)
+
+**What if your entire computer could fit in your pocket?** AEGIS ONE is the long-term hardware ambition of AEGIS Technologies: a pocket-sized intelligent computer that is your phone, your computer and your local AI workstation in one. When you need a computer, its flexible display unrolls on telescoping rails into a full workstation, with a projected keyboard and a spatial pointer, and with intelligence and security at its core.
+
+> **AEGIS ONE is a vision, not a product.** It is not built, not manufactured and not for sale. The device in the film is a 3D concept; the unrolling display, the projected keyboard and the spatial pointer are research goals. The idea was inspired by compact AI computers such as NVIDIA DGX Spark™. AEGIS has no partnership with, or endorsement from, NVIDIA, and AEGIS ONE is not based on NVIDIA hardware. We start with AEGIS OS, which is in private development today.
+
+How it was made: the 3D was rendered on a local GPU with a renderer written for this film, the AEGIS OS screen is a real recording, the founder appears as an avatar animated from the founder's own photo with a synthetic voice, and the music is original. English captions are in the vertical version and as subtitles.
+
 ## ✨ What's new
 
 > New features below are built and tested in a virtual machine (see [How it is tested](#-how-it-is-tested)). They are now on the installable test image, which passed its full virtual-machine test; the real-laptop test is next.
@@ -439,6 +451,7 @@ flowchart LR
 | 🧩 **AEGIS Software** | The AEGIS apps (Security Center, Network Observatory, Game Hub, the Lab and the future AI assistant) grown into a full software suite, with tools that can also help people on other systems. |
 | 💻 **AEGIS Computers** | Laptops and desktops that ship with AEGIS OS ready to go, with parts chosen to work well with it and to respect privacy and repairability. |
 | 📱 **AEGIS Phone** | The AEGIS idea in your pocket: a privacy-first phone experience with the same honest security, clear permissions and the owl look. |
+| 🔷 **AEGIS ONE** *(vision)* | The long-term hardware goal: one pocket-sized intelligent computer that is a phone, a computer and a local AI workstation, and expands into a full workstation with an unrolling display. A research ambition only, see [the vision film](#-the-aegis-one-vision-film). |
 | 🛡️ **AEGIS Cyber Hardware** | Hardware for defenders and learners, such as network protection devices, security keys and kits for *authorized* security training and testing. |
 | 🎓 **And more** | Learning and certification paths for new cyber defenders, services for teams, and a community around ethical security. |
 | 🏢 **AEGIS Company by "KRDN."** | The last goal: one company that brings it all together, from software to hardware, built on the same principles as the OS. |
