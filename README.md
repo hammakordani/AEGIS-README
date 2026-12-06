@@ -41,6 +41,14 @@ Most people have to pick between a simple desktop that hides what it does and a 
 - **For your privacy:** a system that shows what it is doing with real data, makes no hidden network requests and asks before optional ones.
 - **For the long run:** a modular Debian base where every part updates on its own, so AEGIS can keep growing without breaking your computer.
 
+## 🌐 Redefine your digital world (1:00)
+
+[![AEGIS TECHNOLOGIES: Redefine your digital world](assets/aegis-redefine-thumb.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-technologies_redefine_60s_16x9.mp4)
+
+▶️ **[Watch the brand film (1:00, 1080p)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-technologies_redefine_60s_16x9.mp4)** · [Campaign package](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/AEGIS_Redefine-your-digital-world_campaign.md)
+
+*What if technology finally adapted to you?* AEGIS OS switches between **Daily**, **Gaming** and **Cyber** in one click, with no restart, and system changes still ask you first. Every AEGIS OS screen in the film is a real alpha recording. The AI assistant and the EXE Bridge are **planned**, and AEGIS ONE is a **concept**, not an existing product.
+
 ## 🎬 The founder film
 
 [![AEGIS OS: the founder film (2:48)](assets/film-thumbnail.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/founder-film/aegis-founder-film_16x9.mp4)
