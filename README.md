@@ -61,6 +61,18 @@ A 2:48 film about where AEGIS OS is today and where it is going. Every screen in
 
 How it was made: the 3D was rendered on a local GPU with a renderer written for this film, the AEGIS OS screen is a real recording, the founder appears as an avatar animated from the founder's own photo with a synthetic voice, and the music is original. English captions are in the vertical version and as subtitles.
 
+### 🌍 Teaser: AEGIS ONE from space (0:15)
+
+<a href="https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_from-space_15s_9x16.mp4"><img src="assets/aegis-one-from-space-thumb.jpg" alt="AEGIS ONE, Concept 01: from space" width="200" align="left"></a>
+
+▶️ **[Watch the teaser (0:15, vertical 9:16)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_from-space_15s_9x16.mp4)**
+
+AEGIS ONE falls from orbit over Europe at night, re-enters the atmosphere, and lands right in front of you. Then the founder introduces it: *"This is AEGIS ONE. Our vision, brought down to earth."*
+
+It is labelled **Concept 01** and carries the note "concept visualization, not an existing product" on screen throughout. The Earth views use NASA Black Marble 2016 and Blue Marble imagery (public domain).
+
+<br clear="left">
+
 ## ✨ What's new
 
 > New features below are built and tested in a virtual machine (see [How it is tested](#-how-it-is-tested)). They are now on the installable test image, which passed its full virtual-machine test; the real-laptop test is next.
