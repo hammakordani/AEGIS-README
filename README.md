@@ -73,6 +73,18 @@ It is labelled **Concept 01** and carries the note "concept visualization, not a
 
 <br clear="left">
 
+## 📣 AEGIS OS ads: "Asks before it acts"
+
+<a href="https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_ad_asks-first_15s_9x16.mp4"><img src="assets/aegis-os-ad-thumb.jpg" alt="AEGIS OS ad: Changing your system? It asks first." width="200" align="left"></a>
+
+▶️ **[Watch the main ad (0:15, vertical)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_ad_asks-first_15s_9x16.mp4)**
+
+Short hooks (0:08): [Your computer should ask you first](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_hook1_ask-you-first_8s_9x16.mp4) · [Wrong password? Nothing changes](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_hook2_wrong-password_8s_9x16.mp4) · [Open the system log? Password. Every time](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_hook3_system-log_8s_9x16.mp4)
+
+Every scene is a real AEGIS OS alpha screen from our test systems, and every line matches a tested result. On an installed system, system changes ask for the administrator password, and a wrong password changes nothing. Security Center asks for the password each time the system log is opened.
+
+<br clear="left">
+
 ## ✨ What's new
 
 > New features below are built and tested in a virtual machine (see [How it is tested](#-how-it-is-tested)). They are now on the installable test image, which passed its full virtual-machine test; the real-laptop test is next.
