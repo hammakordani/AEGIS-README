@@ -41,6 +41,14 @@ Most people have to pick between a simple desktop that hides what it does and a 
 - **For your privacy:** a system that shows what it is doing with real data, makes no hidden network requests and asks before optional ones.
 - **For the long run:** a modular Debian base where every part updates on its own, so AEGIS can keep growing without breaking your computer.
 
+## 🌐 Redefine your digital world (1:00)
+
+[![AEGIS TECHNOLOGIES: Redefine your digital world](assets/aegis-redefine-thumb.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-technologies_redefine_60s_16x9.mp4)
+
+▶️ **[Watch the brand film (1:00, 1080p)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-technologies_redefine_60s_16x9.mp4)** · [Campaign package](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/AEGIS_Redefine-your-digital-world_campaign.md)
+
+*What if technology finally adapted to you?* AEGIS OS switches between **Daily**, **Gaming** and **Cyber** in one click, with no restart, and system changes still ask you first. Every AEGIS OS screen in the film is a real alpha recording. The AI assistant and the EXE Bridge are **planned**, and AEGIS ONE is a **concept**, not an existing product.
+
 ## 🎬 The founder film
 
 [![AEGIS OS: the founder film (2:48)](assets/film-thumbnail.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/founder-film/aegis-founder-film_16x9.mp4)
@@ -48,6 +56,42 @@ Most people have to pick between a simple desktop that hides what it does and a 
 ▶️ **[Watch the film (16:9, 2:48)](https://github.com/hammakordani/AEGIS-README/releases/download/founder-film/aegis-founder-film_16x9.mp4)** · 📱 [Vertical version (9:16)](https://github.com/hammakordani/AEGIS-README/releases/download/founder-film/aegis-founder-film_9x16.mp4) · [All files and subtitles](https://github.com/hammakordani/AEGIS-README/releases/tag/founder-film)
 
 A 2:48 film about where AEGIS OS is today and where it is going. Every screen in it is a **real recording** of the AEGIS test image running in a virtual machine. Features that do not exist yet are labelled **Planned** or **Vision** on screen. The founder appears as an avatar animated from the founder's own photo, with a synthetic voice. English narration, French subtitles.
+
+## 🔭 The AEGIS ONE vision film
+
+[![AEGIS ONE: the vision (1:00)](assets/aegis-one-thumbnail.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_1080p.mp4)
+
+▶️ **[Watch the film (1:00, 1080p)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_1080p.mp4)** · 🖥️ [4K](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_4k.mp4) · 📱 [Vertical (9:16)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_9x16.mp4) · [All files, subtitles and the production package](https://github.com/hammakordani/AEGIS-README/releases/tag/aegis-one-vision)
+
+**What if your entire computer could fit in your pocket?** AEGIS ONE is the long-term hardware ambition of AEGIS Technologies: a pocket-sized intelligent computer that is your phone, your computer and your local AI workstation in one. When you need a computer, its flexible display unrolls on telescoping rails into a full workstation, with a projected keyboard and a spatial pointer, and with intelligence and security at its core.
+
+> **AEGIS ONE is a vision, not a product.** It is not built, not manufactured and not for sale. The device in the film is a 3D concept; the unrolling display, the projected keyboard and the spatial pointer are research goals. The idea was inspired by compact AI computers such as NVIDIA DGX Spark™. AEGIS has no partnership with, or endorsement from, NVIDIA, and AEGIS ONE is not based on NVIDIA hardware. We start with AEGIS OS, which is in private development today.
+
+How it was made: the 3D was rendered on a local GPU with a renderer written for this film, the AEGIS OS screen is a real recording, the founder appears as an avatar animated from the founder's own photo with a synthetic voice, and the music is original. English captions are in the vertical version and as subtitles.
+
+### 🌍 Teaser: AEGIS ONE from space (0:15)
+
+<a href="https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_from-space_15s_9x16.mp4"><img src="assets/aegis-one-from-space-thumb.jpg" alt="AEGIS ONE, Concept 01: from space" width="200" align="left"></a>
+
+▶️ **[Watch the teaser (0:15, vertical 9:16)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_from-space_15s_9x16.mp4)**
+
+AEGIS ONE falls from orbit over Europe at night, re-enters the atmosphere, and lands right in front of you. Then the founder introduces it: *"This is AEGIS ONE. Our vision, brought down to earth."*
+
+It is labelled **Concept 01** and carries the note "concept visualization, not an existing product" on screen throughout. The Earth views use NASA Black Marble 2016 and Blue Marble imagery (public domain).
+
+<br clear="left">
+
+## 📣 AEGIS OS ads: "Asks before it acts"
+
+<a href="https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_ad_asks-first_15s_9x16.mp4"><img src="assets/aegis-os-ad-thumb.jpg" alt="AEGIS OS ad: Changing your system? It asks first." width="200" align="left"></a>
+
+▶️ **[Watch the main ad (0:15, vertical)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_ad_asks-first_15s_9x16.mp4)**
+
+Short hooks (0:08): [Your computer should ask you first](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_hook1_ask-you-first_8s_9x16.mp4) · [Wrong password? Nothing changes](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_hook2_wrong-password_8s_9x16.mp4) · [Open the system log? Password. Every time](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_hook3_system-log_8s_9x16.mp4)
+
+Every scene is a real AEGIS OS alpha screen from our test systems, and every line matches a tested result. On an installed system, system changes ask for the administrator password, and a wrong password changes nothing. Security Center asks for the password each time the system log is opened.
+
+<br clear="left">
 
 ## ✨ What's new
 
@@ -468,6 +512,7 @@ flowchart LR
 | 🧩 **AEGIS Software** | The AEGIS apps (Security Center, Network Observatory, Game Hub, the Lab and the future AI assistant) grown into a full software suite, with tools that can also help people on other systems. |
 | 💻 **AEGIS Computers** | Laptops and desktops that ship with AEGIS OS ready to go, with parts chosen to work well with it and to respect privacy and repairability. |
 | 📱 **AEGIS Phone** | The AEGIS idea in your pocket: a privacy-first phone experience with the same honest security, clear permissions and the owl look. |
+| 🔷 **AEGIS ONE** *(vision)* | The long-term hardware goal: one pocket-sized intelligent computer that is a phone, a computer and a local AI workstation, and expands into a full workstation with an unrolling display. A research ambition only, see [the vision film](#-the-aegis-one-vision-film). |
 | 🛡️ **AEGIS Cyber Hardware** | Hardware for defenders and learners, such as network protection devices, security keys and kits for *authorized* security training and testing. |
 | 🎓 **And more** | Learning and certification paths for new cyber defenders, services for teams, and a community around ethical security. |
 | 🏢 **AEGIS Company by "KRDN."** | The last goal: one company that brings it all together, from software to hardware, built on the same principles as the OS. |
